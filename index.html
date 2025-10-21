@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>导入产品渠道指导价</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>导入产品渠道指导价</h1>
+    </header>
+
+    <section class="import-section">
+      <div class="import-controls">
+        <label class="file-label">
+          <input id="fileInput" type="file" accept=".xlsx,.xls,.csv" />
+          <span>选择文件</span>
+        </label>
+        <button id="downloadTemplateBtn" class="btn">下载导入模板</button>
+      </div>
+    </section>
+
+    <section class="search-section">
+      <input id="searchInput" type="text" class="search-input" placeholder="搜索 产品69码/产品名称/品牌/规格/零售商/省份/城市/到店内码" />
+      <label class="toggle">
+        <input type="checkbox" id="filterNew" />
+        <span>只看新品</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="filterValid" />
+        <span>只看有效</span>
+      </label>
+      <div id="resultCount" class="result-count">未导入数据</div>
+    </section>
+
+    <section class="table-section">
+      <table id="dataTable">
+        <thead>
+          <tr>
+            <th>产品69码</th>
+            <th>产品名称</th>
+            <th>品牌</th>
+            <th>规格</th>
+            <th>零售商</th>
+            <th>渠道</th>
+            <th>省份</th>
+            <th>城市</th>
+            <th>是否新品</th>
+            <th>是否有效</th>
+            <th>到店内码</th>
+            <th>渠道指导价</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- SheetJS (XLSX) CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="assets/script.js"></script>
+  </body>
+</html>
